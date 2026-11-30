@@ -1,0 +1,9 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Lab only: open access. Tighten before real use.
+    match /notes/{id} {
+      allow read, write: if true;
+    }
+  }
+}
