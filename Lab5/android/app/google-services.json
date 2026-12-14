@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "784129957631",
+    "project_id": "lab5-1d0eb",
+    "storage_bucket": "lab5-1d0eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:784129957631:android:683ffb3054551990c376ca",
+        "android_client_info": {
+          "package_name": "com.lab5"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "784129957631-sebrit8hsi00itle82avndu5lt7d90nu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lab5",
+            "certificate_hash": "d1cfa9f33872267e97464408b59119df3fdfd2f0"
+          }
+        },
+        {
+          "client_id": "784129957631-v1niipcdnte6trau53fdvn37588lecth.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEtehFtZM8KYR3RjwOf0R8m5AyE0lmn4Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "784129957631-v1niipcdnte6trau53fdvn37588lecth.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
